@@ -1,6 +1,8 @@
 # Christmas-Retail-Analysis
 Comprehensive review of holiday revenue, campaign profitability, fulfillment delays, return costs, and disposal exposure across Web, Stores, and Marketplaces (Black Friday through New Year).
 
+![](https://github.com/Jadonsofficiall/Christmas-Retail-Analysis/blob/main/Screenshot%202026-12-29%20002439.png)
+
 # 1. Executive Summary
 During the festive season, retail operations generated $44.84M in total revenue across 45,000 orders (328,000 units sold across 182,140 order lines), delivering $11.30M in gross profit (a 25.2% gross margin). While peak-season campaigns successfully drove top-line volume—with Holiday and Black Friday contributing 80.4% of summed campaign profit—three operational pressures created substantial
 margin and customer-experience exposure:
@@ -18,3 +20,17 @@ Targeted interventions across sizing/fit prevention (20% cut), fulfillment cutof
 Table 1 consolidates top-line KPIs reported on Pages 1 and 2 of the Power BI dashboard alongside key derived unit economics and ratios. Note that after deducting reported shipping costs ($500,100) from gross profit ($11.30M), $10.80M (24.1% margin) remains prior to confirming whether return and disposal costs are already embedded inside Total Cost ($33.54M).
 
 ![](https://github.com/Jadonsofficiall/Christmas-Retail-Analysis/blob/main/Screenshot%202026-12-29%20002018.png)
+
+## Product Category Margin Uniformity:
+Across all 10 product categories (covering 4,000 SKUs in the Product table), gross profit margins cluster tightly within a 2.0 percentage-point band (24%–26%). Beauty and Grocery lead at 26.0%, Apparel trails at 24.0% (creating compounded margin pressure
+alongside Wrong Size returns), and Books, Electronics, Footwear, Home, Jewelry, Sports, and Toys all sit flat at 25.0%.
+
+## Top 10 Promotions Efficiency Signal:
+On Page 2's Top 10 Promotions by Budget & Profit chart (which uses two green tones without a y-axis scale or data labels), planned budget bar heights span 14.0× from the smallest promotion (PR029) to the largest (PR003), while promotion profit bars remain nearly flat (only a 1.19× span between PR041 and PR059). Lower-budget promotions (PR029, PR007, PR046) show profit bars exceeding budget, whereas higher-budget promotions (PR025, PR015, PR030, PR041, PR021, PR059, PR003) show profit bars below budget—signaling diminishing returns to scale pending dollar-scale verification.
+
+# 4. Fulfillment & Delivery Performance
+Only 31.0% of the 45,000 shipments arrived on or before their promised date, leaving 69.0% delayed.
+Comparing performance across all four carriers and all five warehouses reveals virtually no operational
+spread:
+
+![](
