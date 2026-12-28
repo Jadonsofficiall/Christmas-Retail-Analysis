@@ -42,4 +42,15 @@ Because every carrier and every warehouse misses delivery promises by roughly tw
 Total returned-item cost reconciles cleanly at $4.00M across both Page 2 visuals: the five reason-code bars sum to $4.00M, and the two disposition bars (Sum of Returned Item Cost) split into $2.40M Resell (60.0%) and $1.60M Write-off (40.0%).
 
 ![](https://github.com/Jadonsofficiall/Christmas-Retail-Analysis/blob/main/Screenshot%202026-12-29%20003104.png)
-![](
+![](https://github.com/Jadonsofficiall/Christmas-Retail-Analysis/blob/main/Screenshot%202026-12-29%20003127.png)
+
+## Disposal Loss Stack:
+The Write-off bar displays $3.60M in Sum of Disposal Total Loss Row stacked
+beneath $1.60M in returned item cost ($5.20M combined bar height). Stakeholders must not add
+$4.00M and $3.60M into a $7.60M net loss until the Power BI relationship audit confirms whether $3.60M
+captures incremental liquidation/handling costs or reflects row duplication.
+
+# 6. Prioritized Action Plan & Recommendations
+1. Reduce Wrong Size & Changed Mind Returns ($438,000–$657,000 illustrative upside): Deploy interactive sizing guides, detailed fit imagery, and exchange-first gift return portals—starting with Apparel (which also carries the lowest reported margin at 24.0%). A 20.0% to 30.0% reduction across this $2.19M pool (54.8% of total return cost) recovers $438,000 to $657,000.
+2. Fix Shared Fulfillment Cutoffs & SLA Promises ($305,000 illustrative upside): Audit upstream pick/pack capacity, warehouse dispatch cutoffs, and checkout delivery-date promises before next peak season rather than renegotiating individual carriers. Halving Late Delivery return costs ($610,000) frees $305,000 while repairing the 69.0% delayed-delivery experience.
+3. Tighten Pre-Shipment QA & Reallocate High-Budget Promotions ($202,500 Defective upside): Inspect high-defect SKUs and vendors prior to holiday dispatch to trim the $810,000 Defective pool by 25.0%. Before renewing next year's promotional calendar, verify exact dollar ROI for PR003, PR059, and PR021 and shift marginal spend toward smaller, higher-ratio mechanics modeled on PR029, PR007, and PR046.
