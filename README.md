@@ -33,4 +33,12 @@ Only 31.0% of the 45,000 shipments arrived on or before their promised date, lea
 Comparing performance across all four carriers and all five warehouses reveals virtually no operational
 spread:
 
+![](https://github.com/Jadonsofficiall/Christmas-Retail-Analysis/blob/main/Screenshot%202026-12-29%20002945.png)
+
+## Key Operational Insight:
+Because every carrier and every warehouse misses delivery promises by roughly two full days, late deliveries reflect a systemic upstream bottleneck—such as peak order-topack processing delays, aggressive checkout promise dates, or dispatch cutoffs—rather than an underperforming vendor or facility. Simply switching carriers will not resolve the 69.0% late-shipment rate.
+
+# 5. Returns & Disposal Write-Off Exposure
+Total returned-item cost reconciles cleanly at $4.00M across both Page 2 visuals: the five reason-code bars sum to $4.00M, and the two disposition bars (Sum of Returned Item Cost) split into $2.40M Resell (60.0%) and $1.60M Write-off (40.0%).
+
 ![](
