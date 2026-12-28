@@ -17,3 +17,4 @@ Targeted interventions across sizing/fit prevention (20% cut), fulfillment cutof
 # 2. Core Financial & Operational Snapshot
 Table 1 consolidates top-line KPIs reported on Pages 1 and 2 of the Power BI dashboard alongside key derived unit economics and ratios. Note that after deducting reported shipping costs ($500,100) from gross profit ($11.30M), $10.80M (24.1% margin) remains prior to confirming whether return and disposal costs are already embedded inside Total Cost ($33.54M).
 
+![](https://github.com/Jadonsofficiall/Christmas-Retail-Analysis/blob/main/Screenshot%202026-12-29%20002018.png)
