@@ -41,4 +41,5 @@ Because every carrier and every warehouse misses delivery promises by roughly tw
 # 5. Returns & Disposal Write-Off Exposure
 Total returned-item cost reconciles cleanly at $4.00M across both Page 2 visuals: the five reason-code bars sum to $4.00M, and the two disposition bars (Sum of Returned Item Cost) split into $2.40M Resell (60.0%) and $1.60M Write-off (40.0%).
 
+![](https://github.com/Jadonsofficiall/Christmas-Retail-Analysis/blob/main/Screenshot%202026-12-29%20003104.png)
 ![](
